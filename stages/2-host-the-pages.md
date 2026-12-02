@@ -119,7 +119,7 @@ A change later = change the JSON (or `extra-*.css`) → rebuild → copy → pus
 - Repo `shuri-lab/rickey-tiktokshop-project` (public), Pages from `main` / root: `https://shuri-lab.github.io/rickey-tiktokshop-project/`.
 - Sales fragment: `…/offer-1-sales-page/ghl-sales-page.html`, 115,760 bytes, 65 URL replacements, checkout link `https://davidhsai.com/headstart-checkout`, title "TikTok Shop Headstart | Game Tape". Commits `41db95b` (absolute links, checkout link) and `ed0bda1` (wrapper fix, title).
 - Checkout: `…/offer-1-sales-page/ghl-checkout-left.html`. Thank-you: `…/offer-1-sales-page/ghl-thank-you.html`. Upsell: `…/offer-2-upsell/ghl-upsell.html` (~15.8 KB, title "One-time offer | My $4M TikTok Shop System").
-- Downloads: none. Paid files are in the courses. Images: `…/images/opt/` (e.g. `starter-product-list-320.webp`, `offer-2-system-720.webp`, `hero-headstart-mockup-nobg-720.webp`).
+- Downloads: none. Paid files are in the courses. Images: `…/images/opt/` (e.g. `starter-product-list-320.webp`, `offer-2-system-720.webp`, `hero-headstart-v4-nobg-720.webp`).
 - Brand: red `#D30805`, ink `#101017`, cream `#FFF8E7`, line `#E7E3DC`; Poppins (headings), Lato (body), Caveat (signature).
 
 ## ★ Gates (ask the person)

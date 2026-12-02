@@ -139,7 +139,7 @@ Follow-up email to the teammate: sent as a reply in his access-request thread, m
 | Repo | `shuri-lab/rickey-tiktokshop-project` (public), Pages from `main` / root |
 | Base URL | `https://shuri-lab.github.io/rickey-tiktokshop-project/` |
 | Fragments | `offer-1-sales-page/ghl-sales-page.html` (= `pages/1-sales-page.html` here), `offer-1-sales-page/ghl-checkout-left.html` (= `2-checkout-left.html`), `offer-2-upsell/ghl-upsell.html` (= `3-upsell.html`), `offer-1-sales-page/ghl-thank-you.html` (= `4-thank-you.html`) |
-| Images | `images/opt/*.webp`, e.g. `logo-gametape-black-400.webp`, `hero-headstart-mockup-nobg-720.webp` / `-1280.webp`, `starter-product-list-320.webp` (bump), `offer-2-system-720.webp` / `-1280.webp`, `o2-course-240.webp`, `o2-checklist-240.webp`, `o2-hooks-240.webp`, `o2-formats-240.webp`; thank-you uses `images/logo-gametape-stacked-white.png` and `images/rickey-bestbuy.jpg` |
+| Images | `images/opt/*.webp`, e.g. `logo-gametape-black-400.webp`, `hero-headstart-v4-nobg-720.webp` / `-1280.webp`, `starter-product-list-320.webp` (bump), `offer-2-system-720.webp` / `-1280.webp`, `o2-course-240.webp`, `o2-checklist-240.webp`, `o2-hooks-240.webp`, `o2-formats-240.webp`; thank-you uses `images/logo-gametape-stacked-white.png` and `images/rickey-bestbuy.jpg` |
 | Downloads | None. Paid files are in the courses |
 | CORS | `access-control-allow-origin: *` (checked with curl) |
 | Thank-you config | `GT_LINKS={course:'https://54ejrjbw49ecsisozh44.app.clientclub.net/',whatsapp:'<channel link>',support:'<support email>'}` (filled Nov 23) |

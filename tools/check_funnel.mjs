@@ -198,8 +198,14 @@ async function yesAction(url, yes) {
     for (const m of t.matchAll(/<script[^>]*>(\[[\s\S]*?\])<\/script>/g)) {
       let a; try { a = JSON.parse(m[1]); } catch { continue; }
       const val = (i, d = 0) => { if (!Number.isInteger(i) || i < 0 || i >= a.length || d > 5) return i; const v = a[i]; if (Array.isArray(v)) return v.map(x => val(x, d + 1)); if (v && typeof v === 'object') return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, val(x, d + 1)])); return v; };
-      const btns = [];
-      a.forEach((v, i) => { if (v && typeof v === 'object' && !Array.isArray(v) && 'action' in v && 'productId' in v) { const e = val(i), un = x => x && typeof x === 'object' && 'value' in x ? x.value : x; const pid = un(e.productId); btns.push({ text: String(un(e.text) || '').replace(/<[^>]+>/g, ''), action: un(e.action), sale: un(e.saleAction) || null, product: pid && typeof pid === 'object' ? (pid.id || null) : (pid || null) }); } });
+      const btns = [], un = x => x && typeof x === 'object' && 'value' in x ? x.value : x;
+      const add = e => { const pid = un(e.productId); btns.push({ text: String(un(e.text) || '').replace(/<[^>]+>/g, ''), action: un(e.action), sale: un(e.saleAction) || null, product: pid && typeof pid === 'object' ? (pid.id || null) : (pid || null) }); };
+      const isBtn = v => v && typeof v === 'object' && !Array.isArray(v) && 'action' in v && 'productId' in v;
+      // older pages: the button's settings are an entry of the flat array
+      a.forEach((v, i) => { if (isBtn(v)) add(val(i)); });
+      // newer pages (Dec 2026): the page's elements sit in one entry as a JSON string; walk it
+      const walk = (o, d = 0) => { if (!o || typeof o !== 'object' || d > 40) return; if (isBtn(o)) add(o); for (const x of Array.isArray(o) ? o : Object.values(o)) walk(x, d + 1); };
+      if (!btns.length) a.forEach(v => { if (typeof v === 'string' && v.includes('"productId"')) { try { walk(JSON.parse(v)); } catch {} } });
       const hit = btns.find(b => b.text.toUpperCase().startsWith((yes || 'YES').toUpperCase())) || (btns.length === 1 ? btns[0] : null);
       if (hit) return hit;
     }
