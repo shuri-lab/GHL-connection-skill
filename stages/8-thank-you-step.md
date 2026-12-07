@@ -11,6 +11,13 @@
 - Community step: the channel's real picture, one button, and the QR code **on desktop only**. Decode the QR and check it opens the same link as the button.
 - Set the focal point of a face in a round photo (`object-position`), then look at it.
 
+**Updated Dec 7 (David's change spec):** the Rickey page is now **two** steps, and these rules win over the Nov 24 list above:
+- **No course button on the page.** The portal login doesn't sign a new buyer in; only the email's link does. Step 1 is "Check your email." and says to tap "Open my course" **in that email**.
+- **No guides step.** The PDFs live inside the course, so they don't belong here.
+- **No closing quote card.** Fewer things between the buyer and the two actions.
+- **The help line is a standout box directly under step 1:** "Didn't get the email? Having issues?", spam/Promotions first, then the support email as one `mailto:` link (kept on one line on phones). Someone stuck must find it fast.
+- Each step card carries `data-step="N"` so tests can count steps. The Playwright tests are in the Rickey repo: `tests/headstart-thank-you.spec.ts` (7 checks, by visible text).
+
 **Read first:** `knowledge/loader.md` (wrapper fix), the live page in `examples/rickey-headstart-funnel/pages/4-thank-you.html` (Moses's v1 copy is history).
 
 ## Before you start (inputs)
@@ -61,10 +68,10 @@ On a separate tab on `https://<domain>/<slug>-thank-you`:
 | Builder page | `gm6ze7UIIxHSVB1HTQ8M` (step `eb441c41-4ec2-4553-8b42-62e0c39d9091`) |
 | Live | `https://davidhsai.com/headstart-thank-you` |
 | Fragment | `https://shuri-lab.github.io/rickey-tiktokshop-project/offer-1-sales-page/ghl-thank-you.html`, root `gtty-root`, scope `#gty` |
-| Links | `GT_LINKS` course, whatsapp and support filled on Nov 23 (support is temporary) |
+| Links | `GT_LINKS` whatsapp and support (support is temporary). The course link was removed Dec 7 |
 | Header | white stacked logo, red ✓ badge, "You're in. Your **Headstart** begins now.", "Everything is below and in your email. Start with Day 1 today, it takes about 15 minutes." |
-| Steps | 1 "Watch Day 1." → "Open my course →"; 2 "Get your guides." (says where the PDF is; "Added The Starter Product List or My $4M TikTok Shop System? They're in the same place, next to your course."); 3 "Join the Rickey Army." → "Join the channel →" + QR on desktop |
-| Quote | "Most people never make a sale because they wait until they feel ready. You just stopped waiting. See you in Day 1." signed Rickey (Caveat font) |
+| Steps (Dec 7) | 1 "Check your email." ("I just sent you an email with your access link. Tap "Open my course" in that email. It signs you in and starts Day 1.") + red-bordered help box with the support `mailto:`; 2 "Join the Rickey Army." → "Join the channel →" + QR on desktop |
+| Removed Dec 7 | the "Open my course →" button, "Get your guides.", the Rickey quote card |
 | Title | "You're in \| TikTok Shop Headstart" |
 
 ## ★ Gates (ask the person)
