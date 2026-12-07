@@ -34,7 +34,8 @@
 5. (If a text file shows the product without the client prefix, still pick the prefixed catalog product.) **Filters** → Select → **Standard fields** → **Global product** (other options: Order source, custom fields) → operator **Is** → the product list: type part of the name (Rickey: `Headstart`) → **hover** the catalog product `<Client> · <Product>` → click it → zoom to check you didn't pick the course's auto-created product of the same name without the prefix.
 6. **Save trigger.** Then **zoom on the trigger card**: it must read `Global product is in '<Client> · …'` with your product. If the filter line is missing or shows another product, open the trigger again, set the filter, save, and zoom again. Never leave a trigger without its filter.
 
-### C. Grant course access (this product's own course only), then tag the buyer
+### C. Grant course access (this product's own course only), then wait, then tag the buyer
+**Always add a Wait of 2 minutes after Grant course access, before the email** (name it "Wait for the sign-in link"). Without it a new buyer's `{{membership_contact.login_url}}` can still be empty when the email is built, and "Open my course" points to `""` (pitfall 105). In the builder, type the number in the Time period box (the + button steps by 0.1).
 7. Click **+** under the trigger → search `course` → **Grant course access** ("Give a contact access to a course"; pick it by name: "Course grant offer" and the revoke actions are listed next to it) → **Course** = the course (hover, click) → **Save action**.
 7b. **+** → search `tag` → **Add Tag** → type the tag from the plan (`<client>-<product>-buyer`, e.g. `acme-reset-buyer`; create it if GHL offers "create") → **Save action**. Every product's workflow gets its own tag. It lets the client find their buyers and lets other clients' broadcasts exclude them. (Not built on Nov 20; check the action's label on screen.)
 8. **Save the workflow** (top right). Save after every action.
@@ -69,9 +70,9 @@
 ### E. The three workflows
 | Workflow | Trigger filter (Global product Is) | Actions |
 |---|---|---|
-| `<Client> · <Main> delivery` | the main catalog product | Grant course access (main course) → Add tag `<client>-<main>-buyer` → Send email (course link + login + where the guides are + community) |
-| `<Client> · <Bump> delivery` | the bump catalog product | **Grant course access (the bump's own small course)** → Add tag `<client>-<bump>-buyer` → Send email ("Open my …" sign-in link) |
-| `<Client> · <Upsell> delivery` | the upsell catalog product | Grant course access (upsell course, if it is one) → Add tag `<client>-<upsell>-buyer` → Send email (course link, or the booking link for calls, or the invite link for a community: templates C, C2, C3 in `knowledge/memberships-and-workflows.md`) |
+| `<Client> · <Main> delivery` | the main catalog product | Grant course access (main course) → Wait 2 min → Add tag `<client>-<main>-buyer` → Send email (course link + login + where the guides are + community) |
+| `<Client> · <Bump> delivery` | the bump catalog product | **Grant course access (the bump's own small course)** → Wait 2 min → Add tag `<client>-<bump>-buyer` → Send email ("Open my …" sign-in link) |
+| `<Client> · <Upsell> delivery` | the upsell catalog product | Grant course access (upsell course, if it is one) → Wait 2 min → Add tag `<client>-<upsell>-buyer` → Send email (course link, or the booking link for calls, or the invite link for a community: templates C, C2, C3 in `knowledge/memberships-and-workflows.md`) |
 
 - **Nobody gets what they didn't buy:** main workflow → main course only; bump workflow → bump course only; upsell workflow → upsell course only; and the main email never names the bump or the upsell. Check all three before publishing.
 - **Refunds:** should a refunded buyer lose access? Ask. The action exists (**Revoke course access**); Rickey's isn't built because it wasn't decided.

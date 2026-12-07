@@ -147,3 +147,4 @@ Every problem hit while building Rickey's funnel (Nov 20 2026), with the fix tha
 102. **Costs from testing.** Ask AI and emails can be billed by HighLevel. Fix: mention it.
 103. **Platform changes.** GHL moves classic courses and the classic portal on Dec 1 2026. Fix: recheck access and login after it.
 104. **Saying "everything is ready"** when it's built but not proven. Fix: three lists: proven, built but unproven, not done.
+105. **Blank "Open my course" link on a real purchase.** On Dec 7 the first real test order's email had an empty `{{membership_contact.login_url}}`: the link pointed to `""`. The email ran right after "Grant course access", before GHL had made the new buyer's login. Hand-added test contacts didn't show it. Fix: a **Wait 2 minutes** step ("Wait for the sign-in link") between the grant and the email in every delivery workflow, then prove it with a real test order to a brand-new address.
