@@ -1,4 +1,4 @@
-<!-- Thank-you page (Offer 1). Two steps: check your email (the email's link signs them in), join the channel. Fill in the 2 links in GT_LINKS below; empty = placeholder state. -->
+<!-- Thank-you page (Offer 1). Two steps: check your email (the email's link signs them in), join the channel, then a help card. Fill in the 2 links in GT_LINKS below; empty = placeholder state. -->
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Lato:wght@400;700;900&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 <style>
 section:has(#gtty-root),[class*="section-"]:has(#gtty-root),.c-row:has(#gtty-root),.c-column:has(#gtty-root),.inner:has(#gtty-root),.c-custom-code:has(#gtty-root),.custom-code-container:has(#gtty-root){padding:0!important;margin:0!important;max-width:none!important;width:100%!important}
@@ -22,9 +22,10 @@ section:has(#gtty-root),[class*="section-"]:has(#gtty-root),.c-row:has(#gtty-roo
 #gty .btn.off{background:#c9c9cf;pointer-events:none}
 #gty .note{font-size:15px;color:#6b6b75;margin-top:10px}
 #gty .wa{display:flex;gap:16px;align-items:center;margin-bottom:14px}#gty .wa p{margin:0}#gty .wap{flex:none;width:84px;height:84px;border-radius:50%;object-fit:cover}#gty .waqr{display:flex;gap:18px;align-items:center;margin-top:18px;font-size:15px;color:#6b6b75;line-height:1.5}#gty .waqr img{flex:none;width:150px;height:150px;border-radius:21px;border:1px solid #E7E3DC}
-#gty .help{margin-top:4px;background:#FFF4F3;border:2px solid #D30805;border-radius:14px;padding:16px 18px;font-size:18px;line-height:1.5;color:#101017}
+#gty .help{margin-top:8px;background:#FFF4F3;border:2px solid #D30805;border-radius:14px;padding:16px 18px;font-size:18px;line-height:1.5;color:#101017}
 #gty .help b{display:block;font:800 19px/1.3 Poppins,sans-serif;margin-bottom:4px}
 #gty .help span{display:block}
+#gty .step p:last-child{margin-bottom:0}
 #gty .help a{color:#D30805;font-weight:900;text-decoration:underline;white-space:nowrap}
 @media(max-width:767px){#gty .waqr{display:none}#gty .wap{width:72px;height:72px}#gty .top{padding:30px 16px 50px}#gty h1{font-size:28px}#gty .sub{font-size:17px}#gty .step{flex-direction:column;gap:10px;padding:20px 18px}#gty .step h2{margin-top:0}#gty .btn{width:100%;justify-content:center}</style>
 <div id="gty">
@@ -37,8 +38,7 @@ section:has(#gtty-root),[class*="section-"]:has(#gtty-root),.c-row:has(#gtty-roo
   <div class="wrap">
     <div class="step" data-step="1"><div class="n">1</div><div>
       <h2>Check your email.</h2>
-      <p>I just sent you an email with your access link. Tap "Open my course" in that email. It signs you in and starts Day 1.</p>
-      <div class="help" id="gty-help"><b>Didn't get the email? Having issues?</b><span>Check spam or Promotions first.</span></div>
+      <p>I just sent you your access link. Tap "Open my course" in that email to sign in. It can take a few minutes to arrive, so check spam or Promotions too.</p>
     </div></div>
     <div class="step" data-step="2"><div class="n">2</div><div>
       <h2>Join the Rickey Army.</h2>
@@ -50,6 +50,7 @@ section:has(#gtty-root),[class*="section-"]:has(#gtty-root),.c-row:has(#gtty-roo
       <div class="note" id="gty-wa-note"></div>
       <div class="waqr"><img src="https://shuri-lab.github.io/rickey-tiktokshop-project/images/whatsapp-rickey-army-qr.png" width="150" height="150" alt="QR code to join the Rickey Army WhatsApp channel"><span>On a computer? Scan this with your phone's camera to join.</span></div>
     </div></div>
+    <div class="help" id="gty-help"><b>Didn't get the email? Having issues?</b><span>Check spam or Promotions, then give it a few more minutes.</span></div>
   </div>
 </div>
 <script>
@@ -58,6 +59,6 @@ section:has(#gtty-root),[class*="section-"]:has(#gtty-root),.c-row:has(#gtty-roo
   document.title="You're in | TikTok Shop Headstart";
   var w=document.getElementById('gty-wa'),h=document.getElementById('gty-help');
   if(GT_LINKS.whatsapp){w.href=GT_LINKS.whatsapp;}else{w.className+=' off';document.getElementById('gty-wa-note').textContent='The channel link is coming to your email.';}
-  if(GT_LINKS.support){h.innerHTML="<b>Didn't get the email? Having issues?</b><span>Check spam or Promotions first. Still stuck? Write to <a href=\"mailto:"+GT_LINKS.support+"\">"+GT_LINKS.support+"</a> and we'll help you get in.</span>";}
+  if(GT_LINKS.support){h.innerHTML="<b>Didn't get the email? Having issues?</b><span>Write to <a href=\"mailto:"+GT_LINKS.support+"\">"+GT_LINKS.support+"</a> and we'll help you get in.</span>";}
 })();
 </script>

@@ -1,6 +1,6 @@
 # Stage 8 of 12: Thank-you step
 
-**Goal:** the Thank You step is live with our HTML: a confirmation header, two numbered steps (check your email, join the community) with a help box under step 1. Since Dec 7 the Sales Page Playbook generator builds it this way. Every variable link lives in one config object at the top of the fragment; links the client hasn't given yet show a greyed button and a "coming to your email" note instead of a broken link.
+**Goal:** the Thank You step is live with our HTML: a confirmation header, two numbered steps (check your email, join the community), then a help card. Since Dec 7 the Sales Page Playbook generator builds it this way. Every variable link lives in one config object at the top of the fragment; links the client hasn't given yet show a greyed button and a "coming to your email" note instead of a broken link.
 
 **Why:** this is the page every buyer lands on (after YES or NO on the upsell). On Nov 20 the WhatsApp channel link and the support email were still missing, so the page needed a graceful placeholder state. A 20 px white strip appeared at the top because GHL sections are `div`s with a `section-XXXX` class and the first wrapper fix only targeted `<section>`. On phones the numbered circles were squashed (in a column flex layout, `flex:0 0 44px` sizes the height, not the width). And the page can't know whether the buyer took the bump or the upsell, so those point to the course area.
 
@@ -15,7 +15,7 @@
 - **No course button on the page.** The portal login doesn't sign a new buyer in; only the email's link does. Step 1 is "Check your email." and says to tap "Open my course" **in that email**.
 - **No guides step.** The PDFs live inside the course, so they don't belong here.
 - **No closing quote card.** Fewer things between the buyer and the two actions.
-- **The help line is a standout box directly under step 1:** "Didn't get the email? Having issues?", spam/Promotions first, then the support email as one `mailto:` link (kept on one line on phones). Someone stuck must find it fast.
+- **The help line is a standout card at the bottom, after the community step** (moved there the same day so step 2 stays near the phone fold): "Didn't get the email? Having issues?", spam/Promotions first, then the support email as one `mailto:` link (kept on one line on phones). Someone stuck must find it fast.
 - Each step card carries `data-step="N"` so tests can count steps. The Playwright tests are in the Rickey repo: `tests/headstart-thank-you.spec.ts` (7 checks, by visible text).
 
 **Read first:** `knowledge/loader.md` (wrapper fix), the live page in `examples/rickey-headstart-funnel/pages/4-thank-you.html` (Moses's v1 copy is history).
@@ -70,7 +70,7 @@ On a separate tab on `https://<domain>/<slug>-thank-you`:
 | Fragment | `https://shuri-lab.github.io/rickey-tiktokshop-project/offer-1-sales-page/ghl-thank-you.html`, root `gtty-root`, scope `#gty` |
 | Links | `GT_LINKS` whatsapp and support (support is temporary). The course link was removed Dec 7 |
 | Header | white stacked logo, red ✓ badge, "You're in. Your **Headstart** begins now.", "Everything is below and in your email. Start with Day 1 today, it takes about 15 minutes." |
-| Steps (Dec 7) | 1 "Check your email." ("I just sent you an email with your access link. Tap "Open my course" in that email. It signs you in and starts Day 1.") + red-bordered help box with the support `mailto:`; 2 "Join the Rickey Army." → "Join the channel →" + QR on desktop |
+| Steps (Dec 7) | 1 "Check your email." ("I just sent you your access link. Tap "Open my course" in that email to sign in. It can take a few minutes to arrive, so check spam or Promotions too."); 2 "Join the Rickey Army." → "Join the channel →" + QR on desktop; then the red-bordered help card ("Write to [support] and we'll help you get in.") |
 | Removed Dec 7 | the "Open my course →" button, "Get your guides.", the Rickey quote card |
 | Title | "You're in \| TikTok Shop Headstart" |
 
