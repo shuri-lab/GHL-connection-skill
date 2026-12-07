@@ -1,6 +1,6 @@
 # Stage 8 of 12: Thank-you step
 
-**Goal:** the Thank You step is live with our HTML: a confirmation header, three numbered steps (open the course, download the guides, join the community), the client's quote and a help line. Every variable link lives in one config object at the top of the fragment; links the client hasn't given yet show a greyed button and a "coming to your email" note instead of a broken link.
+**Goal:** the Thank You step is live with our HTML: a confirmation header, two numbered steps (check your email, join the community) with a help box under step 1. Since Dec 7 the Sales Page Playbook generator builds it this way. Every variable link lives in one config object at the top of the fragment; links the client hasn't given yet show a greyed button and a "coming to your email" note instead of a broken link.
 
 **Why:** this is the page every buyer lands on (after YES or NO on the upsell). On Nov 20 the WhatsApp channel link and the support email were still missing, so the page needed a graceful placeholder state. A 20 px white strip appeared at the top because GHL sections are `div`s with a `section-XXXX` class and the first wrapper fix only targeted `<section>`. On phones the numbered circles were squashed (in a column flex layout, `flex:0 0 44px` sizes the height, not the width). And the page can't know whether the buyer took the bump or the upsell, so those point to the course area.
 
