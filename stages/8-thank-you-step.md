@@ -66,7 +66,7 @@ On a separate tab on `https://<domain>/<slug>-thank-you`:
 | What | Value |
 |---|---|
 | Builder page | `gm6ze7UIIxHSVB1HTQ8M` (step `eb441c41-4ec2-4553-8b42-62e0c39d9091`) |
-| Live | `https://davidhsai.com/headstart-thank-you` |
+| Live | `https://gametapehq.com/headstart-thank-you` |
 | Fragment | `https://shuri-lab.github.io/rickey-tiktokshop-project/offer-1-sales-page/ghl-thank-you.html`, root `gtty-root`, scope `#gty` |
 | Links | `GT_LINKS` whatsapp and support (support is temporary). The course link was removed Dec 7 |
 | Header | white stacked logo, red ✓ badge, "You're in. Your **Headstart** begins now.", "Everything is below and in your email. Start with Day 1 today, it takes about 15 minutes." |

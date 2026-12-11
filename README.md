@@ -17,10 +17,10 @@ This repo packages every step, setting, workaround and piece of feedback, so any
 
 | Step | Live (Rickey) | Phone screenshot |
 |---|---|---|
-| Sales page | https://davidhsai.com/headstart-page | `examples/rickey-headstart-funnel/screenshots/1-sales-mobile.png` |
-| Checkout + order bump | https://davidhsai.com/headstart-checkout | `…/2-checkout-mobile.png` |
-| One-click upsell ($97) | https://davidhsai.com/headstart-upsell | `…/3-upsell-mobile.png` |
-| Thank you | https://davidhsai.com/headstart-thank-you | `…/4-thankyou-mobile.png` |
+| Sales page | https://gametapehq.com/headstart-page | `examples/rickey-headstart-funnel/screenshots/1-sales-mobile.png` |
+| Checkout + order bump | https://gametapehq.com/headstart-checkout | `…/2-checkout-mobile.png` |
+| One-click upsell ($97) | https://gametapehq.com/headstart-upsell | `…/3-upsell-mobile.png` |
+| Thank you | https://gametapehq.com/headstart-thank-you | `…/4-thankyou-mobile.png` |
 
 `tools/check_funnel.mjs` passes on all 4 steps, at phone and desktop size (Nov 24), including the YES button's real action.
 

@@ -14,10 +14,10 @@ Brand: Game Tape. Red `#D30805`, ink `#101017`, cream `#FFF8E7`; Poppins, Lato, 
 
 ## Live URLs
 
-1. Sales page: https://davidhsai.com/headstart-page (also https://davidhsai.com/headstart)
-2. Checkout: https://davidhsai.com/headstart-checkout
-3. Upsell: https://davidhsai.com/headstart-upsell
-4. Thank you: https://davidhsai.com/headstart-thank-you
+1. Sales page: https://gametapehq.com/headstart-page (also https://gametapehq.com/headstart)
+2. Checkout: https://gametapehq.com/headstart-checkout
+3. Upsell: https://gametapehq.com/headstart-upsell
+4. Thank you: https://gametapehq.com/headstart-thank-you
 5. Course login (client portal): https://54ejrjbw49ecsisozh44.app.clientclub.net/
 
 In GHL: Sites → Funnels → "Rickey · TikTok Shop Headstart" → a step → Edit.

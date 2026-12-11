@@ -1,9 +1,9 @@
 {
-  "name": "Rickey · TikTok Shop Headstart (davidhsai.com)",
+  "name": "Rickey · TikTok Shop Headstart (gametapehq.com)",
   "steps": [
-    { "type": "sales",    "url": "https://davidhsai.com/headstart-page",      "root": "gt-root",   "next": "/headstart-checkout" },
-    { "type": "checkout", "url": "https://davidhsai.com/headstart-checkout",  "root": "gtc-root",  "bump": true, "price": "$27" },
-    { "type": "upsell",   "url": "https://davidhsai.com/headstart-upsell",    "root": "gtu-root",  "yes": "YES", "no": "/headstart-thank-you" },
-    { "type": "thankyou", "url": "https://davidhsai.com/headstart-thank-you", "root": "gtty-root" }
+    { "type": "sales",    "url": "https://gametapehq.com/headstart-page",      "root": "gt-root",   "next": "/headstart-checkout" },
+    { "type": "checkout", "url": "https://gametapehq.com/headstart-checkout",  "root": "gtc-root",  "bump": true, "price": "$27" },
+    { "type": "upsell",   "url": "https://gametapehq.com/headstart-upsell",    "root": "gtu-root",  "yes": "YES", "no": "/headstart-thank-you" },
+    { "type": "thankyou", "url": "https://gametapehq.com/headstart-thank-you", "root": "gtty-root" }
   ]
 }

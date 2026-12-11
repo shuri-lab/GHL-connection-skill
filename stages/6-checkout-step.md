@@ -126,7 +126,7 @@ On a separate tab on `https://<domain>/<slug>-checkout` (Pages polled first if y
 | What | Value |
 |---|---|
 | Builder page | `NPewVghQNsX2rU9aEb0q` |
-| Live | `https://davidhsai.com/headstart-checkout` |
+| Live | `https://gametapehq.com/headstart-checkout` |
 | Fragment | `https://shuri-lab.github.io/rickey-tiktokshop-project/offer-1-sales-page/ghl-checkout-left.html`, root `gtc-root`, scope `#gtc` |
 | Form | One-step; Full Name + Email; quantity, multi-select, coupons off; Accent `#D30805` "Game Tape Red" |
 | Bump | Preset Hairline; Headline "Yes! Add The Starter Product List"; OTO "Only $17 today. One-time payment."; Description "Stop guessing what to sell. Get my list of 37 products people are buying right now, so you can pick your first product tonight."; image `images/opt/starter-product-list-320.webp` injected by script |

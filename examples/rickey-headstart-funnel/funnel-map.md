@@ -19,9 +19,9 @@ App URL prefix used below: `https://app.gohighlevel.com/v2/location/54EJrjBw49eC
 
 | What | Value |
 |---|---|
-| Domain | `davidhsai.com` (also `www.davidhsai.com`), already connected for AI Avatars. Registrar shows **"expiring soon"**. |
-| Why | No free GHL default domain in the account; the owner chose this one "for now, change it later". |
-| Settings → Domains & URL Redirects | 1 domain, Internal Domains (0). Nothing changed there; the domain was only **selected** in the funnel's settings. |
+| Domain | `gametapehq.com` (Rickey's own, GoDaddy; `www` redirects to it), since Dec 11 2026. Nov 20 to Dec 11: `davidhsai.com`, shared with AI Avatars, expires Dec 17 2026. |
+| Why | The first domain was temporary ("for now, change it later") and about to expire. |
+| Settings → Domains & URL Redirects | 2 external domains. `gametapehq.com` is linked to this funnel, default page Sales Page. `davidhsai.com` was not touched. |
 
 ## 3. Funnel
 
@@ -30,7 +30,7 @@ App URL prefix used below: `https://app.gohighlevel.com/v2/location/54EJrjBw49eC
 | Name | `Rickey · TikTok Shop Headstart` |
 | Funnel id | `DH9wPGw485e8HHkbWJaf` |
 | URL | `{app}funnels-websites/funnels/DH9wPGw485e8HHkbWJaf` (Settings: `.../settings`) |
-| Domain / path | `davidhsai.com` / `/headstart` (default was `/rickey--tiktok-shop-headstart`). `https://davidhsai.com/headstart` serves step 1. |
+| Domain / path | `gametapehq.com` / `/headstart` (default was `/rickey--tiktok-shop-headstart`). `https://gametapehq.com/headstart` serves step 1. |
 | Optimize JavaScript | **Off** (was on) |
 | Other settings | Image Optimization on; GDPR fonts off; Auto-generate schema on; Require credit card left as is; no head/body tracking code; no favicon |
 | Step order | Sales Page → Checkout → Upsell → Thank You |
@@ -39,10 +39,10 @@ App URL prefix used below: `https://app.gohighlevel.com/v2/location/54EJrjBw49eC
 
 | Step | Step id | Path (live URL) | Builder page id | Page content |
 |---|---|---|---|---|
-| Sales Page | `69f4c9e5-083a-4864-8812-bbe8e88a20dc` | `/headstart-page` → https://davidhsai.com/headstart-page | `ADjS2vRSoBdGH6bc314y` | 1 section (Allow Rows to take entire width on, padding top/bottom 0) → Code element, loader root `gt-root` → `offer-1-sales-page/ghl-sales-page.html`. Loader: **first version, no `r.ok` guard**, copies `src` scripts. |
-| Checkout | `feb56458-d661-4006-a888-b379d3fb4535` | `/headstart-checkout` → https://davidhsai.com/headstart-checkout | `NPewVghQNsX2rU9aEb0q` | 1 section → 2 Column row: left Code element, root `gtc-root` → `offer-1-sales-page/ghl-checkout-left.html` (loader **unguarded**, inline scripts only); right native **Order Form** (section 6). |
-| Upsell | `2e4e00f0-5834-4f28-a2cd-ca65bc7d26d1` | `/headstart-upsell` → https://davidhsai.com/headstart-upsell | `LdwO92TMbPLv9CaOVOqI` | 1 full-width section: Row 1 Code, root `gtu-root` → `offer-2-upsell/ghl-upsell.html` (guarded loader); Row 2 native Button "YES! Add My $4M TikTok Shop System to My Order For Only $97" (Element name "YES button (one-click upsell)") + Code element with the NO link. |
-| Thank You | `eb441c41-4ec2-4553-8b42-62e0c39d9091` | `/headstart-thank-you` → https://davidhsai.com/headstart-thank-you | `gm6ze7UIIxHSVB1HTQ8M` | 1 full-width section → Code element, root `gtty-root` → `offer-1-sales-page/ghl-thank-you.html` (guarded loader). |
+| Sales Page | `69f4c9e5-083a-4864-8812-bbe8e88a20dc` | `/headstart-page` → https://gametapehq.com/headstart-page | `ADjS2vRSoBdGH6bc314y` | 1 section (Allow Rows to take entire width on, padding top/bottom 0) → Code element, loader root `gt-root` → `offer-1-sales-page/ghl-sales-page.html`. Loader: **first version, no `r.ok` guard**, copies `src` scripts. |
+| Checkout | `feb56458-d661-4006-a888-b379d3fb4535` | `/headstart-checkout` → https://gametapehq.com/headstart-checkout | `NPewVghQNsX2rU9aEb0q` | 1 section → 2 Column row: left Code element, root `gtc-root` → `offer-1-sales-page/ghl-checkout-left.html` (loader **unguarded**, inline scripts only); right native **Order Form** (section 6). |
+| Upsell | `2e4e00f0-5834-4f28-a2cd-ca65bc7d26d1` | `/headstart-upsell` → https://gametapehq.com/headstart-upsell | `LdwO92TMbPLv9CaOVOqI` | 1 full-width section: Row 1 Code, root `gtu-root` → `offer-2-upsell/ghl-upsell.html` (guarded loader); Row 2 native Button "YES! Add My $4M TikTok Shop System to My Order For Only $97" (Element name "YES button (one-click upsell)") + Code element with the NO link. |
+| Thank You | `eb441c41-4ec2-4553-8b42-62e0c39d9091` | `/headstart-thank-you` → https://gametapehq.com/headstart-thank-you | `gm6ze7UIIxHSVB1HTQ8M` | 1 full-width section → Code element, root `gtty-root` → `offer-1-sales-page/ghl-thank-you.html` (guarded loader). |
 
 - Step URLs: `{app}funnels-websites/funnels/DH9wPGw485e8HHkbWJaf/steps/<step id>/overview` (also `/products`, `/products/create`, `/publish`).
 - Builder URLs: `https://app.gohighlevel.com/location/54EJrjBw49eCsIsOZH44/page-builder/<page id>`.
@@ -89,7 +89,7 @@ Bump copy history: v1 "Want a shortcut on picking products? Get the product lane
 | What | Value |
 |---|---|
 | YES button | Native GHL Button; text `YES! Add My $4M TikTok Shop System to My Order For Only $97`; Element name `YES button (one-click upsell)`. Action set Nov 23: One click up/down sell product, Products = "My $4M TikTok Shop System", Sale Actions = Go to Next step. Proven in the live page data |
-| NO link | Custom Code: `<a class="gtu-no" href="https://davidhsai.com/headstart-thank-you">No thanks, I'll keep guessing which products and hooks work, and take 10x longer to get my sales.</a>` |
+| NO link | Custom Code: `<a class="gtu-no" href="/headstart-thank-you">No thanks, I'll keep guessing which products and hooks work, and take 10x longer to get my sales.</a>` |
 | Styling | By the fragment (text tagging `.gtu-yes` / `.gtu-no`) |
 | Reference | AI Avatars funnel → Upsell #1 (builder page `xOzdUz04zbV6ZNcIkXrm`), live at `https://www.davidhsai.com/upsell-1-product--model-videos-page`. YES = link to "One click up/down sell product", Products "AI Avatars System Upsell". Nothing saved there. Its builder was opened on Nov 20; the playbook now forbids opening another client's builder. |
 

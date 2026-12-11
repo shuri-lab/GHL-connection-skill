@@ -2,7 +2,7 @@
 
 Use this when the Stage 1 domain choice is "connect a brand domain": the only domain in the sub-account belongs to another brand, or the client wants the funnel on its own name. It also applies to a new separate sub-account (Stage 0, "If the person picks Separate sub-account").
 
-The Rickey build did not do this (it used the existing domain), so the GHL labels below are from the Settings page layout seen on Nov 20, not from a tested run. Take a screenshot before every click, read the labels on screen, and write anything that differs into `knowledge/feedback-log.md`.
+Tested on Dec 11 2026: `gametapehq.com` (GoDaddy, root domain) connected to the Rickey funnel. Take a screenshot before every click and write anything that differs into `knowledge/feedback-log.md`.
 
 ## Who does what
 
@@ -34,6 +34,15 @@ The Rickey build did not do this (it used the existing domain), so the GHL label
 10. **Select it in the funnel:** Stage 4, step 9 (funnel Settings → Domain), with the exact name you connected.
 11. **Re-run the path-collision check** (Stage 1, Verify): on a brand-new domain nothing else uses the paths; on a domain that was already connected, compare with every funnel that uses it.
 12. **Record** in `funnel-record.md`: the domain, the records, who added them and when, the date GHL verified it, the date https worked.
+
+## The tested run (Dec 11 2026)
+1. **Connect a domain** → row "Funnel/Website/Store/Blog/Webinar" → **Connect** → type the domain → **Continue**.
+2. In the dialog keep "Also add www… and redirect" ticked → **Add record manually** (the blue Continue asks for the registrar's login).
+3. Records shown: `A @ 162.159.140.166` and `CNAME www sites.ludicrous.cloud`. Read them on screen each time: GHL can change them.
+4. A new GoDaddy domain has a parked `@` A record. GHL blocks with "multiple A records that conflict" until it's **replaced**, not added to. The warning is only refreshed by **Back** → **Add record manually**.
+5. **Verify records** took about 40 s. GoDaddy's default `www` → `@` CNAME was accepted as it was, and www redirects to the root.
+6. Next screen: Funnel → pick the client's funnel → default page Sales Page → **Proceed to finish**. This **moves the funnel at once**: the old domain's funnel paths give a 404 from that moment. https worked within about a minute.
+7. Search every live page for the old domain (see `pitfalls.md` #106), then run `check_funnel.mjs`.
 
 ## Verify
 - `dig +short` returns the value GHL showed.

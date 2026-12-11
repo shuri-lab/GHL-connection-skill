@@ -1,6 +1,6 @@
 # Upsell recipe: our HTML page + native YES button (one-click upsell) + NO link
 
-This is how Rickey's $97 one-click upsell (`https://davidhsai.com/headstart-upsell`) was built on Nov 20 2026. Live fragment: `examples/rickey-headstart-funnel/pages/3-upsell.html`. Screenshots: `3-upsell-desktop.png`, `3-upsell-mobile.png`. The full section-by-section design spec (sizes, colors, every line of copy) is in `upsell-checkout-bump-design.md` part D; this file is the GHL build and the rules around it. Quirk codes (B5, D1, P4...) refer to `builder-quirks.md`.
+This is how Rickey's $97 one-click upsell (`https://gametapehq.com/headstart-upsell`) was built on Nov 20 2026. Live fragment: `examples/rickey-headstart-funnel/pages/3-upsell.html`. Screenshots: `3-upsell-desktop.png`, `3-upsell-mobile.png`. The full section-by-section design spec (sizes, colors, every line of copy) is in `upsell-checkout-bump-design.md` part D; this file is the GHL build and the rules around it. Quirk codes (B5, D1, P4...) refer to `builder-quirks.md`.
 
 ## 0. How the one-click upsell works
 
@@ -128,7 +128,7 @@ button.gtu-yes .main-heading-group .main-heading-button{font-size:inherit!import
 
 Typed into the Code element under YES:
 ```html
-<a class="gtu-no" href="https://davidhsai.com/headstart-thank-you">No thanks, I'll keep guessing which products and hooks work, and take 10x longer to get my sales.</a>
+<a class="gtu-no" href="/headstart-thank-you">No thanks, I'll keep guessing which products and hooks work, and take 10x longer to get my sales.</a>
 ```
 Why a code link and not a second native button (David asked for both buttons in GHL, like the reference): a decline needs no payment action, and a native button's "link to" is an awkward native select (D1). The code link avoids that and is styled by the fragment. If the person prefers a native NO button: Button → Text "No thanks, ..." → Button Actions → link to = the URL option → the thank-you URL; the fragment styles it anyway.
 

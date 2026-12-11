@@ -38,7 +38,7 @@
 ### C. The NO link (a small Code element)
 9. With the YES button selected, click the **orange +** on its bottom edge to **add an element below** (same column). Quick Add → clear → `custom` → **Code** → Open Code Editor → type:
    ```html
-   <a class="gtu-no" href="https://<domain>/<slug>-thank-you"><NO text from the plan, starting with "No thanks"></a>
+   <a class="gtu-no" href="/<slug>-thank-you"><NO text from the plan, starting with "No thanks"></a>
    ```
    (Rickey's NO text: "No thanks, I'll keep guessing which products and hooks work, and take 10x longer to get my sales.")
    → zoom → modal **Save** → **page Save**. (A plain link avoids a second native button with another awkward native dropdown. The reference page used a native button linked to a URL; either works, because NO charges nothing.)
@@ -93,11 +93,11 @@ On a separate tab on `https://<domain>/<slug>-upsell`:
 | What | Value |
 |---|---|
 | Builder page | `LdwO92TMbPLv9CaOVOqI` (step `2e4e00f0-5834-4f28-a2cd-ca65bc7d26d1`) |
-| Live | `https://davidhsai.com/headstart-upsell` |
+| Live | `https://gametapehq.com/headstart-upsell` |
 | Fragment | `https://shuri-lab.github.io/rickey-tiktokshop-project/offer-2-upsell/ghl-upsell.html`, root `gtu-root`, scope `#gtu` |
 | Catalog / step product | `Rickey · My $4M TikTok Shop System` ($97, `6b00cb846b61070feb19cb0a`) / "My $4M TikTok Shop System" |
 | YES | "YES! Add My $4M TikTok Shop System to My Order For Only $97", element name "YES button (one-click upsell)". Action set by Claude on Nov 23 (Ask AI + key press), proven in the live page data: sell-product, go-to-next-funnel-step |
-| NO | `<a class="gtu-no" href="https://davidhsai.com/headstart-thank-you">No thanks, I'll keep guessing which products and hooks work, and take 10x longer to get my sales.</a>` |
+| NO | `<a class="gtu-no" href="/headstart-thank-you">No thanks, I'll keep guessing which products and hooks work, and take 10x longer to get my sales.</a>` |
 | Reference studied | AI Avatars Funnel → Upsell #1 (page `xOzdUz04zbV6ZNcIkXrm`): YES = link to "One click up/down sell product", Products "AI Avatars System Upsell"; nothing saved there. Its builder was opened on Nov 20; **don't repeat that**: the labels are now documented here, and another client's builder is off-limits |
 | Layout | Section 1 (full width) → Row 1: Code (loader) → Row 2: Button (YES) → Code (NO) below it |
 

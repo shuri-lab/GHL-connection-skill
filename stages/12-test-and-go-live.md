@@ -79,7 +79,7 @@ Check every workflow reads 0 enrolled first. If Stage 0 flagged a workflow that 
 - The open-items list is complete and the sign-off is recorded (who, when).
 
 ## Rickey example values
-- Live: `https://davidhsai.com/headstart-page` → `/headstart-checkout` → `/headstart-upsell` → `/headstart-thank-you`. `examples/rickey-headstart-funnel/funnel.json` is the checker input.
+- Live: `https://gametapehq.com/headstart-page` → `/headstart-checkout` → `/headstart-upsell` → `/headstart-thank-you`. `examples/rickey-headstart-funnel/funnel.json` is the checker input.
 - Status on Nov 24: pages live; `check_funnel.mjs` passes all 8 with `YES sells`; delivery proven on two test contacts added to the workflows by hand (main only → one course; all three → three courses under one contact; the sign-in link reached "Set new password"); the person received the emails. Nobody has logged in as a buyer yet. **Not yet:** the two test orders, Live mode (the funnel is in Test), final domain, videos, legal links, tracking, dedicated sending domain, TJ's sign-off.
 - Sign-off rule: TJ signs off before real traffic.
 - Moses's copy file sets the bar for the test: "this email arrives in under 2 minutes with every link working, course login works, channel link opens."
